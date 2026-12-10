@@ -51,7 +51,7 @@
 
 <section class="row" aria-labelledby="toc-h">
 <h2 id="toc-h">Contents</h2>
-<ol class="toc"><li><a href="#context">Context and my role</a></li><li><a href="#ai-decisions">Deciding claims with AI</a></li><li><a href="#payments">Payments: four screens to one</a></li><li><a href="#operations">Less work per claim</a></li><li><a href="#engineering">Working with engineering</a></li><li><a href="#results">Results</a></li></ol>
+<ol class="toc"><li><a href="#context">Context and my role</a></li><li><a href="#payments">Payments: four screens to one</a></li><li><a href="#ai-decisions">Deciding claims with AI</a></li><li><a href="#operations">Less work per claim</a></li><li><a href="#engineering">Working with engineering</a></li><li><a href="#results">Results</a></li></ol>
 </section>
 
 <section class="row" id="context" aria-labelledby="context-h">
@@ -68,6 +68,15 @@
 <p class="label">Team</p><ul class="team"><li class="chip">Founding product designer</li><li class="chip">Founders</li><li class="chip">Engineers</li><li class="chip">Operations team</li></ul>
 </section>
 
+<section class="row" id="payments" aria-labelledby="payments-h">
+<h2 id="payments-h">Payments: four screens to one</h2>
+<p class="lede">Paying out a claim took an operator about four minutes, across four screens.</p>
+<p>Most of those steps existed because of compliance, and engineering did not want to cut them. Payments are where a mistake costs real money, so the concern was fair. Instead of arguing about screens, we went through the requirements together, one by one, and sorted them into two groups: the ones the rules actually require, and the ones the team had assumed were required.</p>
+<p>The real requirements stayed, as checks on the payment screen. The assumed ones went. Four screens became one, and time per payment fell to under 90 seconds.</p>
+<figure class="shots"><img src="assets/cases/claimsorted/03-payment-before-after.png" width="2880" height="1040" alt="Diagram: four screens, each with a mix of real and assumed requirements, about 4 minutes per payment; then one screen with the real requirements as checks, under 90 seconds per payment." loading="lazy" decoding="async"><figcaption>Schematic of the change, not the real screens.</figcaption></figure>
+<figure class="shots"><img src="assets/cases/claimsorted/04-payout-one-screen.png" width="2880" height="1240" alt="Payment screen: the amount taken from the approved decision, the payee, and a list of checks that passed, with one Pay button." loading="lazy" decoding="async"><figcaption>One screen: the amount comes from the approved decision, and the checks run on their own.</figcaption></figure>
+</section>
+
 <section class="row" id="ai-decisions" aria-labelledby="ai-decisions-h">
 <h2 id="ai-decisions-h">Deciding claims with AI</h2>
 <p class="lede">The model reads the documents in a claim and proposes a decision. A person reviews it. The design question was what that person needs to see to approve or correct a decision, and trust it enough to move on.</p>
@@ -76,15 +85,6 @@
 <p>Early designs showed the recommended amount with a model confidence score. Operators ignored it: a percentage gave them nothing to check. They trusted the system when they could see where each figure came from, down to the document and the line.</p>
 <p>That changed the product, not only the screen. Before launch, engineering restructured the model output around it, so every figure comes back with its source. The review screen is built on that: each line of the settlement links to the place it was read from.</p>
 <figure class="shots"><img src="assets/cases/claimsorted/02-confidence-vs-source.png" width="2880" height="1240" alt="Two versions of the same settlement. Left: one amount and an 87% confidence bar. Right: the same amount split into lines, each with a link to its source document." loading="lazy" decoding="async"><figcaption>Same decision, two ways to show it. Operators acted on the version on the right.</figcaption></figure>
-</section>
-
-<section class="row" id="payments" aria-labelledby="payments-h">
-<h2 id="payments-h">Payments: four screens to one</h2>
-<p class="lede">Paying out a claim took an operator about four minutes, across four screens.</p>
-<p>Most of those steps existed because of compliance, and engineering did not want to cut them. Payments are where a mistake costs real money, so the concern was fair. Instead of arguing about screens, we went through the requirements together, one by one, and sorted them into two groups: the ones the rules actually require, and the ones the team had assumed were required.</p>
-<p>The real requirements stayed, as checks on the payment screen. The assumed ones went. Four screens became one, and time per payment fell to under 90 seconds.</p>
-<figure class="shots"><img src="assets/cases/claimsorted/03-payment-before-after.png" width="2880" height="1040" alt="Diagram: four screens, each with a mix of real and assumed requirements, about 4 minutes per payment; then one screen with the real requirements as checks, under 90 seconds per payment." loading="lazy" decoding="async"><figcaption>Schematic of the change, not the real screens.</figcaption></figure>
-<figure class="shots"><img src="assets/cases/claimsorted/04-payout-one-screen.png" width="2880" height="1240" alt="Payment screen: the amount taken from the approved decision, the payee, and a list of checks that passed, with one Pay button." loading="lazy" decoding="async"><figcaption>One screen: the amount comes from the approved decision, and the checks run on their own.</figcaption></figure>
 </section>
 
 <section class="row" id="operations" aria-labelledby="operations-h">
