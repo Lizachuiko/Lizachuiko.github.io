@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tellis case study, Liza Chuiko</title>
+<meta name="description" content="Tellis case study by Liza Chuiko. AI agents for ecommerce catalogues: how a team approves thousands of AI edits without checking each one.">
+<link rel="canonical" href="https://lizachuiko.github.io/case-tellis.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizachuiko.github.io/case-tellis.html">
+<meta property="og:title" content="Tellis case study, Liza Chuiko">
+<meta property="og:description" content="AI agents for ecommerce catalogues: how a team approves thousands of AI edits without checking each one.">
+<meta property="og:image" content="https://lizachuiko.github.io/assets/cases/tellis/01-what-the-agents-found.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap">
+<link rel="stylesheet" href="assets/case.css">
+</head>
+<body>
+
+<header class="wrap bar">
+  <a class="chip" href="./">← Liza Chuiko</a>
+  <nav aria-label="Site">
+    <a class="chip" href="./#work">Work</a>
+    <a class="chip" href="./#about">About</a>
+    <a class="chip" href="./#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+<article>
+<header class="case-head">
+  <ul class="tags"><li>B2B SaaS</li><li>AI agents</li><li>Ecommerce</li><li>Zero to one</li></ul>
+  <h1>Approving thousands of AI edits without checking each one</h1>
+  <dl class="facts">
+    <div><dt>Company</dt><dd><a href="https://tellis.ai/" target="_blank" rel="noopener">Tellis</a></dd></div>
+    <div><dt>Role</dt><dd>Product designer, contract</dd></div>
+    <div><dt>Year</dt><dd>2026</dd></div>
+  </dl>
+  <p class="private">The Tellis product is private. The screens on this page are my own recreations with sample data, not the product or its marketing. No customer data is shown.</p>
+</header>
+
+<figure class="lead"><img src="assets/cases/tellis/01-what-the-agents-found.png" width="2880" height="1280" alt="Catalogue health screen after the first scan: four totals, then four ranked cards of work, each with products affected, effort and a button to set up a batch."></figure>
+<dl class="stats stats--top">
+  <div><dt>3 months</dt><dd class="stat__label">from idea to the first version customers used</dd></div>
+  <div><dt>Days</dt><dd class="stat__label">for customers to test each concept</dd></div>
+  <div><dt>5 states</dt><dd class="stat__label">designed for every flow, failure included</dd></div>
+</dl>
+
+<section class="row" id="context" aria-labelledby="context-h">
+<h2 id="context-h">Context and my role</h2>
+<p class="lede">Tellis builds AI agents for ecommerce teams. The agents audit a store's catalogue, fill in missing product data, rewrite stale product pages and send the fixes back to the store. The company is backed by Balderton and NVIDIA.</p>
+<p>I joined on contract in June 2026. With the founders I defined the problem and the scope, then took the product from idea to its first customer-facing version in three months.</p>
+</section>
+
+<section class="row" id="problem" aria-labelledby="problem-h">
+<h2 id="problem-h">The hard part was trust</h2>
+<p class="lede">For a store, the catalogue is the business. We were asking teams to connect it to a new product and let agents change thousands of product pages.</p>
+<p>Three things could stop them. They might not know where to start. They might not trust what the agents wrote. And even if they did, no team can check thousands of AI edits one at a time. The flow had to answer all three.</p>
+</section>
+
+<section class="row" id="flow" aria-labelledby="flow-h">
+<h2 id="flow-h">Connect, see, review, publish</h2>
+<p class="lede">The core flow has four steps: connect a store, see what the agents found, review in batches, publish in stages.</p>
+<h3>Start from what is worth doing</h3>
+<p>The main screen used to lead with a heatmap of catalogue quality. I reworked it to lead with ranked work instead: each card says how many products it covers, how much effort it takes, and which sources the agents will use. The product proposes, the team decides.</p>
+<h3>Review in batches, with the source on every value</h3>
+<p>Work comes in batches of similar products, so a reviewer checks a group once instead of a thousand rows. Each value shows whether it came from the store's own data or was added by the agent, and where the agent took it from. A reviewer can approve, edit or hide a single product, approve a whole group, or write one instruction that refines the entire batch.</p>
+<figure class="shots"><img src="assets/cases/tellis/02-batch-review.png" width="2880" height="1200" alt="Batch review screen: a five-step progress bar at Review, a group of 48 running shoes with material, fit and closure values tagged Source or AI, row actions, and a field to refine the whole batch with one instruction." loading="lazy" decoding="async"><figcaption>Values from the store are marked Source, values the agent added are marked AI. One instruction at the bottom refines all 1,240 products.</figcaption></figure>
+<p>Conflicts follow the same idea. When the feed and the product page disagree, the reviewer picks the source of truth once per group. One rule is fixed in the flow, not left to the reviewer: product data always wins over unverified marketing claims. Rules that come up again and again are decided once and applied to the whole catalogue.</p>
+<h3>Lock, then publish in stages</h3>
+<p>Once a batch is approved it is locked, so nothing changes between review and going live. Teams publish one or several locked batches in one action, and the flow ends with links to check the live pages. For image generation, a small pilot run has to be approved before the full batch runs, which keeps spend under control.</p>
+</section>
+
+<section class="row" id="states" aria-labelledby="states-h">
+<h2 id="states-h">Every state, not only the happy path</h2>
+<p class="lede">Agents work on thousands of products, and a long run can fail halfway. Every flow had its empty, loading, partial, error and failed-process states designed, so a team never lost work or got stuck.</p>
+<figure class="shots"><img src="assets/cases/tellis/03-states.png" width="2880" height="940" alt="Five state cards: connect your store; scanning 4,120 of 12,480 products; findings from 2 of 3 sources; lost access to the store; generation stopped at 640 of 1,240 with a resume button." loading="lazy" decoding="async"><figcaption>The five states of the first scan and a generation run.</figcaption></figure>
+</section>
+
+<section class="row" id="how" aria-labelledby="how-h">
+<h2 id="how-h">How I worked</h2>
+<ul class="list">
+  <li><strong>Prototypes on real data</strong>I built the flows as interactive prototypes in Claude Code and Cursor, on real catalogue exports with thousands of products, so we saw how the screens hold up at real scale.</li>
+  <li><strong>Customers in the loop</strong>Customers tested each concept within days. I prepared and ran the client demos and prototype walkthroughs.</li>
+  <li><strong>Release reviews</strong>I reviewed every release with the engineers and fixed design and usability issues before it shipped.</li>
+</ul>
+</section>
+</article>
+
+<a class="next" href="case-ozon.html"><span>Next case</span><b>OZON</b></a>
+
+<footer class="foot">
+  <span>© 2026 Liza Chuiko</span>
+  <span><a href="./#contact">Contact</a> · <a href="https://www.linkedin.com/in/elizaveta-chuiko-1a038ab4/" target="_blank" rel="noopener">LinkedIn</a></span>
+</footer>
+</main>
+</body>
+</html>
