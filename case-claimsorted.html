@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ClaimSorted case study, Liza Chuiko</title>
+<meta name="description" content="ClaimSorted case study by Liza Chuiko. AI claim decisions that operators can check, and a payment flow cut from four screens to one.">
+<link rel="canonical" href="https://lizachuiko.github.io/case-claimsorted.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizachuiko.github.io/case-claimsorted.html">
+<meta property="og:title" content="ClaimSorted case study, Liza Chuiko">
+<meta property="og:description" content="AI claim decisions that operators can check, and a payment flow cut from four screens to one.">
+<meta property="og:image" content="https://lizachuiko.github.io/assets/cases/claimsorted/01-decision-review.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap">
+<link rel="stylesheet" href="assets/case.css">
+</head>
+<body>
+
+<header class="wrap bar">
+  <a class="chip" href="./">← Liza Chuiko</a>
+  <nav aria-label="Site">
+    <a class="chip" href="./#work">Work</a>
+    <a class="chip" href="./#about">About</a>
+    <a class="chip" href="./#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+<article>
+<header class="case-head">
+  <ul class="tags"><li>B2B SaaS</li><li>AI</li><li>Insurance</li><li>Payments</li><li>Operator tools</li></ul>
+  <h1>Claim decisions operators can check, and payouts in one screen</h1>
+  <dl class="facts">
+    <div><dt>Company</dt><dd><a href="https://claimsorted.com/" target="_blank" rel="noopener">ClaimSorted</a></dd></div>
+    <div><dt>Role</dt><dd>Founding product designer, first design hire</dd></div>
+    <div><dt>Years</dt><dd>Apr 2025 to Jun 2026</dd></div>
+  </dl>
+  <p class="private">ClaimSorted is a private product. The screens on this page are recreated with sample data. No customer, claim or company data is shown.</p>
+</header>
+
+<figure class="lead"><img src="assets/cases/claimsorted/01-decision-review.png" width="2880" height="1480" alt="Claim review screen: a recommended settlement of £1,842.50 broken into lines, each linked to a source document. The selected line opens the invoice on the right with the used figure highlighted."></figure>
+<dl class="stats stats--top">
+  <div><dt>4 → 1</dt><dd class="stat__label">screens per payment</dd></div>
+  <div><dt>&lt;90 s</dt><dd class="stat__label">per payment, down from about 4 minutes</dd></div>
+  <div><dt>−30%</dt><dd class="stat__label">operator processing time, about</dd></div>
+  <div><dt>Self-serve</dt><dd class="stat__label">customer setup, instead of weeks of engineer work</dd></div>
+</dl>
+
+<section class="row" aria-labelledby="toc-h">
+<h2 id="toc-h">Contents</h2>
+<ol class="toc"><li><a href="#context">Context and my role</a></li><li><a href="#ai-decisions">Deciding claims with AI</a></li><li><a href="#payments">Payments: four screens to one</a></li><li><a href="#operations">Less work per claim</a></li><li><a href="#engineering">Working with engineering</a></li><li><a href="#results">Results</a></li></ol>
+</section>
+
+<section class="row" id="context" aria-labelledby="context-h">
+<h2 id="context-h">Context and my role</h2>
+<p class="lede">ClaimSorted makes AI that decides insurance claims. It is a B2B product, backed by Y Combinator, and has raised $13M.</p>
+<p>I joined as the first designer, while the product was being built. For fourteen months I worked with the founders, the engineers and the operations team every day, and owned the design work from research to release.</p>
+<ul class="list">
+  <li><strong>Research</strong>Sessions with operators on how they actually handle claims, step by step.</li>
+  <li><strong>The review workspace</strong>Where an operator checks what the AI decided before anything is paid.</li>
+  <li><strong>Payments</strong>The flow that pays out an approved claim.</li>
+  <li><strong>Customer setup</strong>A self-serve flow for new customers.</li>
+  <li><strong>The design system</strong>Built from zero and checked against production.</li>
+</ul>
+<p class="label">Team</p><ul class="team"><li class="chip">Founding product designer</li><li class="chip">Founders</li><li class="chip">Engineers</li><li class="chip">Operations team</li></ul>
+</section>
+
+<section class="row" id="ai-decisions" aria-labelledby="ai-decisions-h">
+<h2 id="ai-decisions-h">Deciding claims with AI</h2>
+<p class="lede">The model reads the documents in a claim and proposes a decision. A person reviews it. The design question was what that person needs to see to approve or correct a decision, and trust it enough to move on.</p>
+<p>Before drawing screens, I ran research with operators on how they actually handled claims. We used it to decide which steps the model should take over, and where a person stays in the loop.</p>
+<h3>Operators ignored the confidence score</h3>
+<p>Early designs showed the recommended amount with a model confidence score. Operators ignored it: a percentage gave them nothing to check. They trusted the system when they could see where each figure came from, down to the document and the line.</p>
+<p>That changed the product, not only the screen. Before launch, engineering restructured the model output around it, so every figure comes back with its source. The review screen is built on that: each line of the settlement links to the place it was read from.</p>
+<figure class="shots"><img src="assets/cases/claimsorted/02-confidence-vs-source.png" width="2880" height="1240" alt="Two versions of the same settlement. Left: one amount and an 87% confidence bar. Right: the same amount split into lines, each with a link to its source document." loading="lazy" decoding="async"><figcaption>Same decision, two ways to show it. Operators acted on the version on the right.</figcaption></figure>
+</section>
+
+<section class="row" id="payments" aria-labelledby="payments-h">
+<h2 id="payments-h">Payments: four screens to one</h2>
+<p class="lede">Paying out a claim took an operator about four minutes, across four screens.</p>
+<p>Most of those steps existed because of compliance, and engineering did not want to cut them. Payments are where a mistake costs real money, so the concern was fair. Instead of arguing about screens, we went through the requirements together, one by one, and sorted them into two groups: the ones the rules actually require, and the ones the team had assumed were required.</p>
+<p>The real requirements stayed, as checks on the payment screen. The assumed ones went. Four screens became one, and time per payment fell to under 90 seconds.</p>
+<figure class="shots"><img src="assets/cases/claimsorted/03-payment-before-after.png" width="2880" height="1040" alt="Diagram: four screens, each with a mix of real and assumed requirements, about 4 minutes per payment; then one screen with the real requirements as checks, under 90 seconds per payment." loading="lazy" decoding="async"><figcaption>Schematic of the change, not the real screens.</figcaption></figure>
+<figure class="shots"><img src="assets/cases/claimsorted/04-payout-one-screen.png" width="2880" height="1240" alt="Payment screen: the amount taken from the approved decision, the payee, and a list of checks that passed, with one Pay button." loading="lazy" decoding="async"><figcaption>One screen: the amount comes from the approved decision, and the checks run on their own.</figcaption></figure>
+</section>
+
+<section class="row" id="operations" aria-labelledby="operations-h">
+<h2 id="operations-h">Less work per claim</h2>
+<p class="lede">The same approach, applied to the rest of the operator's day and to customer onboarding.</p>
+<ul class="list">
+  <li><strong>12 steps removed</strong>Mapping the operator workflow showed twelve redundant steps. Removing them cut processing time by about 30%.</li>
+  <li><strong>Self-serve customer setup</strong>Each new customer used to be configured by hand by engineers, which took weeks. I designed a setup flow that customers complete themselves.</li>
+</ul>
+</section>
+
+<section class="row" id="engineering" aria-labelledby="engineering-h">
+<h2 id="engineering-h">Working with engineering</h2>
+<p class="lede">I prototyped in code and stayed with the work until it shipped.</p>
+<ul class="list">
+  <li><strong>Prototypes as the spec</strong>I built flows in Cursor and Claude Code. Engineers used them as the spec, so they built from something that already behaved like the product.</li>
+  <li><strong>A design system, checked against production</strong>I built the system from zero: colour roles, type, spacing and components. Then I compared production with it and kept fixing the differences with engineers until they matched.</li>
+</ul>
+<figure class="shots"><img src="assets/cases/claimsorted/05-design-system.png" width="2880" height="1440" alt="Design system sheet: colour roles, type scale, spacing and radius, buttons, status badges, source chips, inputs and a check row." loading="lazy" decoding="async"><figcaption>Part of the system that carries the review and payment screens. Recreated.</figcaption></figure>
+</section>
+
+<section class="row" id="results" aria-labelledby="results-h">
+<h2 id="results-h">Results</h2>
+<dl class="stats"><div><dt>&lt;90 s</dt><dd class="stat__label">per payment</dd><dd class="stat__text">Down from about 4 minutes, after four screens became one.</dd></div><div><dt>−30%</dt><dd class="stat__label">operator processing time</dd><dd class="stat__text">About 30%, from removing 12 redundant steps.</dd></div><div><dt>Self-serve</dt><dd class="stat__label">customer setup</dd><dd class="stat__text">Replaced weeks of engineers configuring each new customer by hand.</dd></div></dl>
+<p style="margin-top:1.4em">And one change that does not fit in a number: the model's output was restructured around what operators needed to trust it, before launch.</p>
+</section>
+</article>
+
+<a class="next" href="case-ozon.html"><span>Next case</span><b>OZON</b></a>
+
+<footer class="foot">
+  <span>© 2026 Liza Chuiko</span>
+  <span><a href="./#contact">Contact</a> · <a href="https://www.linkedin.com/in/elizaveta-chuiko-1a038ab4/" target="_blank" rel="noopener">LinkedIn</a></span>
+</footer>
+</main>
+</body>
+</html>

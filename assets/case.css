@@ -265,3 +265,14 @@ h3 {
   html { scroll-behavior: auto; }
   .next b, .chip { transition: none; }
 }
+
+/* ───── Private-product note and captions under screens (ClaimSorted, Tellis) ───── */
+.private {
+  margin: clamp(16px, 2vw, 26px) 0 0; max-width: 40em;
+  color: var(--mute); font-size: var(--step-0);
+}
+.private::before { content: "● "; color: var(--signal); }
+.shots img + figcaption {
+  font-family: var(--text); font-size: var(--step-0); font-variation-settings: normal;
+  font-weight: 400; color: var(--mute); text-wrap: pretty;
+}
